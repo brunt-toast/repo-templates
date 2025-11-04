@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "nuget.config": "xml",
+        "Directory.Build.targets": "xml",
+        "*.rsp": "shellscript"
+    }
+}

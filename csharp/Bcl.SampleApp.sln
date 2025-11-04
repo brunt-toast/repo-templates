@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35514.174
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bcl.SampleApp.Console", "src\Bcl.SampleApp.Console\Bcl.SampleApp.Console.csproj", "{47745957-9165-4B6D-9493-4BD1B71A6CB7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bcl.SampleApp.Api", "src\Bcl.SampleApp.Api\Bcl.SampleApp.Api.csproj", "{ACC41638-B1D1-40EB-AA3B-FF572714EDB3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bcl.SampleApp.Web", "src\Bcl.SampleApp.Web\Bcl.SampleApp.Web.csproj", "{CBA37EA4-7868-43DF-AD30-48F6426F3688}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bcl.SampleApp.Native", "src\Bcl.SampleApp.Native\Bcl.SampleApp.Native.csproj", "{09FC0BCB-54C0-4187-9AEC-4FF63C73C361}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bcl.SampleApp.Lib", "src\Bcl.SampleApp.Lib\Bcl.SampleApp.Lib.csproj", "{67621250-9FD0-4CDC-B01D-8BBE26DAE299}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{72D98E40-694A-4ADB-926A-A68B1AB2877E}"
+	ProjectSection(SolutionItems) = preProject
+		.dockerignore = .dockerignore
+		.editorconfig = .editorconfig
+		.gitattributes = .gitattributes
+		.gitignore = .gitignore
+		azure-pipelines.yml = azure-pipelines.yml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{47745957-9165-4B6D-9493-4BD1B71A6CB7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{47745957-9165-4B6D-9493-4BD1B71A6CB7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{47745957-9165-4B6D-9493-4BD1B71A6CB7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{47745957-9165-4B6D-9493-4BD1B71A6CB7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ACC41638-B1D1-40EB-AA3B-FF572714EDB3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ACC41638-B1D1-40EB-AA3B-FF572714EDB3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ACC41638-B1D1-40EB-AA3B-FF572714EDB3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ACC41638-B1D1-40EB-AA3B-FF572714EDB3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CBA37EA4-7868-43DF-AD30-48F6426F3688}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CBA37EA4-7868-43DF-AD30-48F6426F3688}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CBA37EA4-7868-43DF-AD30-48F6426F3688}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CBA37EA4-7868-43DF-AD30-48F6426F3688}.Release|Any CPU.Build.0 = Release|Any CPU
+		{09FC0BCB-54C0-4187-9AEC-4FF63C73C361}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{09FC0BCB-54C0-4187-9AEC-4FF63C73C361}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{09FC0BCB-54C0-4187-9AEC-4FF63C73C361}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{09FC0BCB-54C0-4187-9AEC-4FF63C73C361}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{09FC0BCB-54C0-4187-9AEC-4FF63C73C361}.Release|Any CPU.Build.0 = Release|Any CPU
+		{09FC0BCB-54C0-4187-9AEC-4FF63C73C361}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{67621250-9FD0-4CDC-B01D-8BBE26DAE299}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{67621250-9FD0-4CDC-B01D-8BBE26DAE299}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{67621250-9FD0-4CDC-B01D-8BBE26DAE299}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{67621250-9FD0-4CDC-B01D-8BBE26DAE299}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

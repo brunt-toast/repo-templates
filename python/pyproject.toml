@@ -1,0 +1,14 @@
+[project]
+name = "myproject"
+version = "0.1.0"
+description = "Example Python project"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "requests",
+    "pydantic",
+]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"

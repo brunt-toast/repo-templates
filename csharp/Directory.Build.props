@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <WarningsAsErrors>CA2017</WarningsAsErrors>
+  </PropertyGroup>
+</Project>
